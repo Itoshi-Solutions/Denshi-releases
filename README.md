@@ -2,9 +2,9 @@
 
 Deneyap Kart için kontrol merkezi. Rust ile yazıldı.
 
-### [Windows için indir](https://github.com/Itoshi-Solutions/Denshi-releases/releases/download/v2.3.3/Denshi_2.3.3_x64-setup.exe)
+### [Windows için indir](https://github.com/Itoshi-Solutions/Denshi-releases/releases/download/v2.3.4/Denshi_2.3.4_x64-setup.exe)
 
-### [Android telefon için indir](https://github.com/Itoshi-Solutions/Denshi-releases/releases/download/v2.3.3/Denshi_2.3.3.apk)
+### [Android telefon için indir](https://github.com/Itoshi-Solutions/Denshi-releases/releases/download/v2.3.4/Denshi_2.3.4.apk)
 
 İki düğme de son sürümün dosyasını doğrudan indirir.
 
